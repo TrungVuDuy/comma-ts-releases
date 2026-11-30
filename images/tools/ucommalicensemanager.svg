@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!--
-  Source for Packaging/uCommaLicenseManager/Icon.png (and the matching thumbnail in
-  Packaging/Catalog/uCommaLicenseManager.png - re-export at 96x96 and copy over both after
+  Source for build/plugins/uCommaLicenseManager/Icon.png (and the matching thumbnail in
+  build/catalog/uCommaLicenseManager.png - re-export at 96x96 and copy over both after
   editing, since the .tsep/catalog ship the rasterised .png, not this file).
 
   Matches the same "small line-art diagram + orange Comma flag mark, bottom-right" style as the
-  other three plugins' icons (Packaging/uRebarEndMarker/Icon.png etc.) - a padlock instead of a
+  other three plugins' icons (build/plugins/uRebarEndMarker/Icon.png etc.) - a padlock instead of a
   dimension/rebar diagram, since this plugin manages the license rather than drawing anything.
 -->
 
