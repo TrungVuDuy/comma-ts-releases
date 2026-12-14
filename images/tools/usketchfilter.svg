@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="96" height="96">
+  <!-- Placeholder icon, hand-authored (not traced) - a funnel over a line and a circle, the sketch kinds
+       uSketchFilter keeps. Replace freely; nothing here is load-bearing, see Icons/README.md. -->
+  <polygon points="14,14 82,14 56,44 56,70 40,78 40,44" fill="#363545" />
+  <line x1="10" y1="88" x2="34" y2="64" stroke="#FF8100" stroke-width="6" stroke-linecap="round" />
+  <circle cx="74" cy="74" r="12" fill="none" stroke="#FF8100" stroke-width="6" />
+</svg>
