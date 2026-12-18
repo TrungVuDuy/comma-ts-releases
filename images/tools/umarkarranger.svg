@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Mark Arranger</title>
+  <!-- Left structural member (muted body x=2..6 + crisp anchor edge x=6..8) -->
+  <path d="M2 3H6V29H2Z" fill="#9EA0AB" />
+  <path d="M6 3H8V29H6Z" fill="#363545" />
+  <!-- Right vertical alignment datum (crisp 1px dashes at x=29..30) -->
+  <path d="M29 3H30V7H29Z M29 9H30V13H29Z M29 15H30V19H29Z M29 21H30V25H29Z M29 27H30V29H29Z" fill="#81818D" />
+  <!-- Upper leader + hollow mark frame (12x10, 2px walls, 6px cavity) + crisp text bar -->
+  <path d="M7.5 13L11.5 8H15" fill="none" stroke="#363545" stroke-width="2" stroke-linejoin="miter" />
+  <path d="M15 3H27V13H15ZM17 5V11H25V5Z" fill="#363545" fill-rule="evenodd" />
+  <path d="M19 7H23V9H19Z" fill="#363545" />
+  <!-- Lower leader + hollow mark frame + crisp text bar -->
+  <path d="M7.5 27L11.5 22H15" fill="none" stroke="#363545" stroke-width="2" stroke-linejoin="miter" />
+  <path d="M15 17H27V27H15ZM17 19V25H25V19Z" fill="#363545" fill-rule="evenodd" />
+  <path d="M19 21H23V23H19Z" fill="#363545" />
+  <!-- Green anchor snap dots on member edge -->
+  <circle cx="7" cy="13" r="2.35" fill="#71A141" />
+  <circle cx="7" cy="27" r="2.35" fill="#71A141" />
+</svg>
